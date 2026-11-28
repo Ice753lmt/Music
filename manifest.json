@@ -1,0 +1,12 @@
+{
+  "name": "Music fill",
+  "short_name": "Music fill",
+  "description": "Không gian âm nhạc của bạn",
+  "start_url": "./",
+  "scope": "./",
+  "display": "standalone",
+  "orientation": "portrait",
+  "background_color": "#100c0f",
+  "theme_color": "#590d22",
+  "icons": []
+}
